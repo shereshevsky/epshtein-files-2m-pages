@@ -1,0 +1,838 @@
+{
+  "modularity": 0.1747,
+  "n_communities": 4,
+  "n_persons": 174,
+  "n_edges": 1212,
+  "communities": [
+    {
+      "id": 0,
+      "size": 85,
+      "internal_edges": 167,
+      "total_weight": 26486,
+      "members": [
+        {
+          "name": "Jeffrey Epstein",
+          "weight": 14678
+        },
+        {
+          "name": "Donald Trump",
+          "weight": 9034
+        },
+        {
+          "name": "Richard Kahn",
+          "weight": 755
+        },
+        {
+          "name": "Peggy Siegal",
+          "weight": 197
+        },
+        {
+          "name": "Paul Krassner",
+          "weight": 164
+        },
+        {
+          "name": "Robert Kuhn",
+          "weight": 124
+        },
+        {
+          "name": "Joi Ito",
+          "weight": 119
+        },
+        {
+          "name": "Christina Galbraith",
+          "weight": 99
+        },
+        {
+          "name": "Brad Wechsler",
+          "weight": 94
+        },
+        {
+          "name": "Tom Pritzker",
+          "weight": 62
+        },
+        {
+          "name": "Tyler Shears",
+          "weight": 60
+        },
+        {
+          "name": "Bruce Moskowitz",
+          "weight": 58
+        },
+        {
+          "name": "Jonathan Farkas",
+          "weight": 57
+        },
+        {
+          "name": "Brad S. Karp",
+          "weight": 56
+        },
+        {
+          "name": "Anas Alrasheed",
+          "weight": 52
+        },
+        {
+          "name": "Alireza Ittihadieh",
+          "weight": 48
+        },
+        {
+          "name": "Thorbjorn Jagland",
+          "weight": 38
+        },
+        {
+          "name": "Jes Staley",
+          "weight": 35
+        },
+        {
+          "name": "Linda Stone",
+          "weight": 34
+        },
+        {
+          "name": "Al Seckel",
+          "weight": 33
+        },
+        {
+          "name": "Barbro Ehnbom",
+          "weight": 33
+        },
+        {
+          "name": "David Grosof",
+          "weight": 29
+        },
+        {
+          "name": "Caroline Lang",
+          "weight": 27
+        },
+        {
+          "name": "Zubair Khan",
+          "weight": 26
+        },
+        {
+          "name": "Daniel Siad",
+          "weight": 26
+        },
+        {
+          "name": "Joscha Bach",
+          "weight": 24
+        },
+        {
+          "name": "Paul Barrett",
+          "weight": 24
+        },
+        {
+          "name": "Amanda Ens",
+          "weight": 23
+        },
+        {
+          "name": "Danny Goldberg",
+          "weight": 20
+        },
+        {
+          "name": "Jack Lang",
+          "weight": 18
+        },
+        {
+          "name": "Terry Kafka",
+          "weight": 17
+        },
+        {
+          "name": "Peter Thiel",
+          "weight": 17
+        },
+        {
+          "name": "Steven Pfeiffer",
+          "weight": 17
+        },
+        {
+          "name": "Philip Kafka",
+          "weight": 16
+        },
+        {
+          "name": "Stephen Hanson",
+          "weight": 16
+        },
+        {
+          "name": "Andres Serrano",
+          "weight": 16
+        },
+        {
+          "name": "Bennet J. Moskowitz",
+          "weight": 16
+        },
+        {
+          "name": "Erika Kellerhals",
+          "weight": 14
+        },
+        {
+          "name": "Eric Roth",
+          "weight": 14
+        },
+        {
+          "name": "Richard Merkin",
+          "weight": 14
+        },
+        {
+          "name": "Barry Josephson",
+          "weight": 12
+        },
+        {
+          "name": "Anil Ambani",
+          "weight": 11
+        },
+        {
+          "name": "Reid Hoffman",
+          "weight": 11
+        },
+        {
+          "name": "Katherine Keating",
+          "weight": 10
+        },
+        {
+          "name": "Masha Drokova",
+          "weight": 10
+        },
+        {
+          "name": "Bill Siegel",
+          "weight": 10
+        },
+        {
+          "name": "Harry Fisch",
+          "weight": 10
+        },
+        {
+          "name": "Richard Joslin",
+          "weight": 10
+        },
+        {
+          "name": "Alain Forget",
+          "weight": 9
+        },
+        {
+          "name": "David Mitchell",
+          "weight": 8
+        },
+        {
+          "name": "Gianni Serazzi",
+          "weight": 8
+        },
+        {
+          "name": "Cecile de Jongh",
+          "weight": 8
+        },
+        {
+          "name": "Terje Rod-Larsen",
+          "weight": 8
+        },
+        {
+          "name": "Andreas Kraus",
+          "weight": 8
+        },
+        {
+          "name": "Stanley Rosenberg",
+          "weight": 8
+        },
+        {
+          "name": "Neal Kassell",
+          "weight": 8
+        },
+        {
+          "name": "Tim Zagat",
+          "weight": 8
+        },
+        {
+          "name": "Etienne Binant",
+          "weight": 8
+        },
+        {
+          "name": "Melanie Walker",
+          "weight": 7
+        },
+        {
+          "name": "B.S. Stern",
+          "weight": 6
+        },
+        {
+          "name": "Moshe Hoffman",
+          "weight": 6
+        },
+        {
+          "name": "Nancy Cain",
+          "weight": 6
+        },
+        {
+          "name": "Joshua Cooper Ramo",
+          "weight": 6
+        },
+        {
+          "name": "Jide Zeitlin",
+          "weight": 6
+        },
+        {
+          "name": "Tracie Morrissey",
+          "weight": 6
+        },
+        {
+          "name": "Jeremy Rubin",
+          "weight": 6
+        },
+        {
+          "name": "Paul Morris",
+          "weight": 5
+        },
+        {
+          "name": "Mohamed Waheed Hassani",
+          "weight": 5
+        },
+        {
+          "name": "Robert Gold",
+          "weight": 4
+        },
+        {
+          "name": "David Fiszel",
+          "weight": 4
+        },
+        {
+          "name": "Peter Attia",
+          "weight": 4
+        },
+        {
+          "name": "Heather Mann",
+          "weight": 4
+        },
+        {
+          "name": "Donald Rubin",
+          "weight": 4
+        },
+        {
+          "name": "Joseph Vinciguerra",
+          "weight": 4
+        },
+        {
+          "name": "Vinit Sahni",
+          "weight": 4
+        },
+        {
+          "name": "Scott Stambaugh",
+          "weight": 4
+        },
+        {
+          "name": "Martin Nowak",
+          "weight": 4
+        },
+        {
+          "name": "Maksim Nemtsev",
+          "weight": 4
+        },
+        {
+          "name": "Steven Gaydos",
+          "weight": 4
+        },
+        {
+          "name": "Mohamed Waheed",
+          "weight": 3
+        },
+        {
+          "name": "John Mcfarlane",
+          "weight": 3
+        },
+        {
+          "name": "Edward Rod Larsen",
+          "weight": 2
+        },
+        {
+          "name": "Ian Osborne",
+          "weight": 2
+        },
+        {
+          "name": "Steven Sinofsky",
+          "weight": 2
+        },
+        {
+          "name": "John Brockman",
+          "weight": 2
+        }
+      ]
+    },
+    {
+      "id": 1,
+      "size": 37,
+      "internal_edges": 228,
+      "total_weight": 22294,
+      "members": [
+        {
+          "name": "Bill Clinton",
+          "weight": 5098
+        },
+        {
+          "name": "Alan Dershowitz",
+          "weight": 3230
+        },
+        {
+          "name": "Ghislaine Maxwell",
+          "weight": 2145
+        },
+        {
+          "name": "Brad Edwards",
+          "weight": 1820
+        },
+        {
+          "name": "Virginia Roberts Giuffre",
+          "weight": 1634
+        },
+        {
+          "name": "Darren Indyke",
+          "weight": 1027
+        },
+        {
+          "name": "Martin G. Weinberg",
+          "weight": 884
+        },
+        {
+          "name": "Ken Starr",
+          "weight": 864
+        },
+        {
+          "name": "Alexander Acosta",
+          "weight": 783
+        },
+        {
+          "name": "Jack Goldberg",
+          "weight": 773
+        },
+        {
+          "name": "Landon Thomas Jr.",
+          "weight": 726
+        },
+        {
+          "name": "David Boies",
+          "weight": 381
+        },
+        {
+          "name": "Roy Black",
+          "weight": 343
+        },
+        {
+          "name": "Kevin Spacey",
+          "weight": 288
+        },
+        {
+          "name": "Nadia Marcinkova",
+          "weight": 257
+        },
+        {
+          "name": "Sarah Kellen",
+          "weight": 231
+        },
+        {
+          "name": "Jean-Luc Brunel",
+          "weight": 211
+        },
+        {
+          "name": "Larry Visoski",
+          "weight": 211
+        },
+        {
+          "name": "Chris Tucker",
+          "weight": 200
+        },
+        {
+          "name": "Naomi Campbell",
+          "weight": 180
+        },
+        {
+          "name": "Laura Menninger",
+          "weight": 134
+        },
+        {
+          "name": "Debbie Fein",
+          "weight": 131
+        },
+        {
+          "name": "David Schoen",
+          "weight": 126
+        },
+        {
+          "name": "Jessica Cadwell",
+          "weight": 126
+        },
+        {
+          "name": "Torla Haddad Coleman",
+          "weight": 84
+        },
+        {
+          "name": "Louis Freeh",
+          "weight": 82
+        },
+        {
+          "name": "Adriana Ross",
+          "weight": 74
+        },
+        {
+          "name": "Fred Haddad",
+          "weight": 62
+        },
+        {
+          "name": "Robert D. Critton",
+          "weight": 40
+        },
+        {
+          "name": "Jay Lefkowitz",
+          "weight": 36
+        },
+        {
+          "name": "Matthew Hiltzik",
+          "weight": 26
+        },
+        {
+          "name": "Mortimer Zuckerman",
+          "weight": 22
+        },
+        {
+          "name": "Michael S. Sitrick",
+          "weight": 15
+        },
+        {
+          "name": "Jacquie Johnson",
+          "weight": 14
+        },
+        {
+          "name": "Michael J. Pike",
+          "weight": 14
+        },
+        {
+          "name": "Jackie Perczek",
+          "weight": 12
+        },
+        {
+          "name": "Connie Zaguirre",
+          "weight": 10
+        }
+      ]
+    },
+    {
+      "id": 2,
+      "size": 50,
+      "internal_edges": 269,
+      "total_weight": 21398,
+      "members": [
+        {
+          "name": "Leon Black",
+          "weight": 3554
+        },
+        {
+          "name": "Prince Andrew",
+          "weight": 2053
+        },
+        {
+          "name": "Woody Allen",
+          "weight": 1847
+        },
+        {
+          "name": "Steve Bannon",
+          "weight": 1486
+        },
+        {
+          "name": "Michael Wolff",
+          "weight": 1297
+        },
+        {
+          "name": "Bill Gates",
+          "weight": 1117
+        },
+        {
+          "name": "Larry Summers",
+          "weight": 1084
+        },
+        {
+          "name": "Kathy Ruemmler",
+          "weight": 1021
+        },
+        {
+          "name": "Les Wexner",
+          "weight": 938
+        },
+        {
+          "name": "Reid Weingarten",
+          "weight": 855
+        },
+        {
+          "name": "Ehud Barak",
+          "weight": 787
+        },
+        {
+          "name": "Barry J. Cohen",
+          "weight": 625
+        },
+        {
+          "name": "Steven Hoffenberg",
+          "weight": 538
+        },
+        {
+          "name": "Lesley Groff",
+          "weight": 506
+        },
+        {
+          "name": "Tom Barrack",
+          "weight": 454
+        },
+        {
+          "name": "Lawrence Krauss",
+          "weight": 376
+        },
+        {
+          "name": "Lisa New",
+          "weight": 321
+        },
+        {
+          "name": "Glenn Dubin",
+          "weight": 292
+        },
+        {
+          "name": "Katie Couric",
+          "weight": 290
+        },
+        {
+          "name": "Boris Nikolic",
+          "weight": 287
+        },
+        {
+          "name": "Noam Chomsky",
+          "weight": 237
+        },
+        {
+          "name": "Nicholas Ribis",
+          "weight": 224
+        },
+        {
+          "name": "Barnaby Marsh",
+          "weight": 221
+        },
+        {
+          "name": "Peter Mandelson",
+          "weight": 131
+        },
+        {
+          "name": "Deepak Chopra",
+          "weight": 115
+        },
+        {
+          "name": "Robert Trivers",
+          "weight": 106
+        },
+        {
+          "name": "Sultan Bin Sulayern",
+          "weight": 90
+        },
+        {
+          "name": "David Blaine",
+          "weight": 78
+        },
+        {
+          "name": "Marvin Minsky",
+          "weight": 73
+        },
+        {
+          "name": "Faith Kates",
+          "weight": 68
+        },
+        {
+          "name": "Steven Pinker",
+          "weight": 62
+        },
+        {
+          "name": "Melanie Spinella",
+          "weight": 61
+        },
+        {
+          "name": "David Stern",
+          "weight": 44
+        },
+        {
+          "name": "Donna Karan",
+          "weight": 30
+        },
+        {
+          "name": "Ed Boyden",
+          "weight": 24
+        },
+        {
+          "name": "Michael Miller",
+          "weight": 21
+        },
+        {
+          "name": "Eva Dubin",
+          "weight": 20
+        },
+        {
+          "name": "Jesse Kornbluth",
+          "weight": 12
+        },
+        {
+          "name": "Denyse Sabagh",
+          "weight": 8
+        },
+        {
+          "name": "George Stephanopoulos",
+          "weight": 8
+        },
+        {
+          "name": "Bob Crowe",
+          "weight": 7
+        },
+        {
+          "name": "Gerald Barton",
+          "weight": 6
+        },
+        {
+          "name": "David Haig",
+          "weight": 6
+        },
+        {
+          "name": "Mohamed Seydou Diagne",
+          "weight": 5
+        },
+        {
+          "name": "Carolyn Rangel",
+          "weight": 3
+        },
+        {
+          "name": "Nancy Portland",
+          "weight": 2
+        },
+        {
+          "name": "Peter Aldhouse",
+          "weight": 2
+        },
+        {
+          "name": "Leah Reis-Dennis",
+          "weight": 2
+        },
+        {
+          "name": "Armando Fernandez,D.D.S",
+          "weight": 2
+        },
+        {
+          "name": "Sam Harris",
+          "weight": 2
+        }
+      ]
+    },
+    {
+      "id": 3,
+      "size": 2,
+      "internal_edges": 1,
+      "total_weight": 10,
+      "members": [
+        {
+          "name": "Susan Edelman",
+          "weight": 5
+        },
+        {
+          "name": "Danny Frost",
+          "weight": 5
+        }
+      ]
+    }
+  ],
+  "top_bridges": [
+    {
+      "name": "Donald Trump",
+      "community": 0,
+      "betweenness": 0.2545
+    },
+    {
+      "name": "Jeffrey Epstein",
+      "community": 0,
+      "betweenness": 0.2256
+    },
+    {
+      "name": "Leon Black",
+      "community": 2,
+      "betweenness": 0.0768
+    },
+    {
+      "name": "Bill Clinton",
+      "community": 1,
+      "betweenness": 0.0523
+    },
+    {
+      "name": "Woody Allen",
+      "community": 2,
+      "betweenness": 0.0444
+    },
+    {
+      "name": "Lawrence Krauss",
+      "community": 2,
+      "betweenness": 0.0397
+    },
+    {
+      "name": "Prince Andrew",
+      "community": 2,
+      "betweenness": 0.0352
+    },
+    {
+      "name": "Barry J. Cohen",
+      "community": 2,
+      "betweenness": 0.0308
+    },
+    {
+      "name": "Marvin Minsky",
+      "community": 2,
+      "betweenness": 0.0293
+    },
+    {
+      "name": "Matthew Hiltzik",
+      "community": 1,
+      "betweenness": 0.0284
+    },
+    {
+      "name": "Darren Indyke",
+      "community": 1,
+      "betweenness": 0.0251
+    },
+    {
+      "name": "Steve Bannon",
+      "community": 2,
+      "betweenness": 0.0213
+    },
+    {
+      "name": "Jean-Luc Brunel",
+      "community": 1,
+      "betweenness": 0.0209
+    },
+    {
+      "name": "Alan Dershowitz",
+      "community": 1,
+      "betweenness": 0.0208
+    },
+    {
+      "name": "Bill Gates",
+      "community": 2,
+      "betweenness": 0.0206
+    },
+    {
+      "name": "Ghislaine Maxwell",
+      "community": 1,
+      "betweenness": 0.0184
+    },
+    {
+      "name": "Jesse Kornbluth",
+      "community": 2,
+      "betweenness": 0.0177
+    },
+    {
+      "name": "Lesley Groff",
+      "community": 2,
+      "betweenness": 0.0176
+    },
+    {
+      "name": "Jes Staley",
+      "community": 0,
+      "betweenness": 0.0163
+    },
+    {
+      "name": "Tom Barrack",
+      "community": 2,
+      "betweenness": 0.015
+    }
+  ]
+}

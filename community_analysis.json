@@ -1,0 +1,386 @@
+{
+  "method": "Louvain community detection on person co-occurrence graph",
+  "graph": {
+    "nodes": 174,
+    "edges": 1212
+  },
+  "modularity_full_graph": 0.1747,
+  "modularity_without_hubs": 0.1746,
+  "communities": {
+    "Central Figures": {
+      "size": 2,
+      "top_members": [
+        {
+          "name": "Jeffrey Epstein",
+          "weight": 14678
+        },
+        {
+          "name": "Donald Trump",
+          "weight": 9034
+        }
+      ]
+    },
+    "Legal / Criminal Case": {
+      "size": 65,
+      "top_members": [
+        {
+          "name": "Leon Black",
+          "weight": 3554
+        },
+        {
+          "name": "Woody Allen",
+          "weight": 1847
+        },
+        {
+          "name": "Steve Bannon",
+          "weight": 1486
+        },
+        {
+          "name": "Michael Wolff",
+          "weight": 1297
+        },
+        {
+          "name": "Bill Gates",
+          "weight": 1117
+        },
+        {
+          "name": "Larry Summers",
+          "weight": 1084
+        },
+        {
+          "name": "Kathy Ruemmler",
+          "weight": 1021
+        },
+        {
+          "name": "Reid Weingarten",
+          "weight": 855
+        },
+        {
+          "name": "Ehud Barak",
+          "weight": 787
+        },
+        {
+          "name": "Barry J. Cohen",
+          "weight": 625
+        },
+        {
+          "name": "Tom Barrack",
+          "weight": 454
+        },
+        {
+          "name": "Lawrence Krauss",
+          "weight": 376
+        },
+        {
+          "name": "Lisa New",
+          "weight": 321
+        },
+        {
+          "name": "Glenn Dubin",
+          "weight": 292
+        },
+        {
+          "name": "Katie Couric",
+          "weight": 290
+        }
+      ]
+    },
+    "Power Elite & Financial Network": {
+      "size": 24,
+      "top_members": [
+        {
+          "name": "Alan Dershowitz",
+          "weight": 3230
+        },
+        {
+          "name": "Ghislaine Maxwell",
+          "weight": 2145
+        },
+        {
+          "name": "Brad Edwards",
+          "weight": 1820
+        },
+        {
+          "name": "Virginia Roberts Giuffre",
+          "weight": 1634
+        },
+        {
+          "name": "Les Wexner",
+          "weight": 938
+        },
+        {
+          "name": "Landon Thomas Jr.",
+          "weight": 726
+        },
+        {
+          "name": "Lesley Groff",
+          "weight": 506
+        },
+        {
+          "name": "David Boies",
+          "weight": 381
+        },
+        {
+          "name": "Kevin Spacey",
+          "weight": 288
+        },
+        {
+          "name": "Nadia Marcinkova",
+          "weight": 257
+        },
+        {
+          "name": "Sarah Kellen",
+          "weight": 231
+        },
+        {
+          "name": "Jean-Luc Brunel",
+          "weight": 211
+        },
+        {
+          "name": "Larry Visoski",
+          "weight": 211
+        },
+        {
+          "name": "Chris Tucker",
+          "weight": 200
+        },
+        {
+          "name": "Naomi Campbell",
+          "weight": 180
+        }
+      ]
+    },
+    "Florida & Personal Circle": {
+      "size": 25,
+      "top_members": [
+        {
+          "name": "Bill Clinton",
+          "weight": 5098
+        },
+        {
+          "name": "Prince Andrew",
+          "weight": 2053
+        },
+        {
+          "name": "Darren Indyke",
+          "weight": 1027
+        },
+        {
+          "name": "Steven Hoffenberg",
+          "weight": 538
+        },
+        {
+          "name": "Boris Nikolic",
+          "weight": 287
+        },
+        {
+          "name": "Debbie Fein",
+          "weight": 131
+        },
+        {
+          "name": "Joi Ito",
+          "weight": 119
+        },
+        {
+          "name": "Torla Haddad Coleman",
+          "weight": 84
+        },
+        {
+          "name": "Faith Kates",
+          "weight": 68
+        },
+        {
+          "name": "Fred Haddad",
+          "weight": 62
+        },
+        {
+          "name": "Bruce Moskowitz",
+          "weight": 58
+        },
+        {
+          "name": "Jay Lefkowitz",
+          "weight": 36
+        },
+        {
+          "name": "Linda Stone",
+          "weight": 34
+        },
+        {
+          "name": "Barbro Ehnbom",
+          "weight": 33
+        },
+        {
+          "name": "David Grosof",
+          "weight": 29
+        }
+      ]
+    },
+    "Defense Legal Team": {
+      "size": 18,
+      "top_members": [
+        {
+          "name": "Martin G. Weinberg",
+          "weight": 884
+        },
+        {
+          "name": "Ken Starr",
+          "weight": 864
+        },
+        {
+          "name": "Alexander Acosta",
+          "weight": 783
+        },
+        {
+          "name": "Jack Goldberg",
+          "weight": 773
+        },
+        {
+          "name": "Roy Black",
+          "weight": 343
+        },
+        {
+          "name": "Paul Krassner",
+          "weight": 164
+        },
+        {
+          "name": "Jessica Cadwell",
+          "weight": 126
+        },
+        {
+          "name": "Robert D. Critton",
+          "weight": 40
+        },
+        {
+          "name": "Matthew Hiltzik",
+          "weight": 26
+        },
+        {
+          "name": "Danny Goldberg",
+          "weight": 20
+        },
+        {
+          "name": "Jacquie Johnson",
+          "weight": 14
+        },
+        {
+          "name": "Jackie Perczek",
+          "weight": 12
+        },
+        {
+          "name": "Reid Hoffman",
+          "weight": 11
+        },
+        {
+          "name": "Connie Zaguirre",
+          "weight": 10
+        },
+        {
+          "name": "Nancy Cain",
+          "weight": 6
+        }
+      ]
+    },
+    "New York Social Circle": {
+      "size": 8,
+      "top_members": [
+        {
+          "name": "Richard Kahn",
+          "weight": 755
+        },
+        {
+          "name": "Peggy Siegal",
+          "weight": 197
+        },
+        {
+          "name": "Christina Galbraith",
+          "weight": 99
+        },
+        {
+          "name": "Tyler Shears",
+          "weight": 60
+        },
+        {
+          "name": "Paul Barrett",
+          "weight": 24
+        },
+        {
+          "name": "Amanda Ens",
+          "weight": 23
+        },
+        {
+          "name": "Steven Pfeiffer",
+          "weight": 17
+        },
+        {
+          "name": "Jesse Kornbluth",
+          "weight": 12
+        }
+      ]
+    },
+    "Peripheral": {
+      "size": 28,
+      "top_members": [
+        {
+          "name": "Thorbjorn Jagland",
+          "weight": 38
+        },
+        {
+          "name": "Stephen Hanson",
+          "weight": 16
+        },
+        {
+          "name": "Andres Serrano",
+          "weight": 16
+        },
+        {
+          "name": "Erika Kellerhals",
+          "weight": 14
+        },
+        {
+          "name": "Eric Roth",
+          "weight": 14
+        },
+        {
+          "name": "Richard Merkin",
+          "weight": 14
+        },
+        {
+          "name": "Masha Drokova",
+          "weight": 10
+        },
+        {
+          "name": "Gianni Serazzi",
+          "weight": 8
+        },
+        {
+          "name": "Cecile de Jongh",
+          "weight": 8
+        },
+        {
+          "name": "Stanley Rosenberg",
+          "weight": 8
+        },
+        {
+          "name": "Neal Kassell",
+          "weight": 8
+        },
+        {
+          "name": "Tim Zagat",
+          "weight": 8
+        },
+        {
+          "name": "Melanie Walker",
+          "weight": 7
+        },
+        {
+          "name": "Moshe Hoffman",
+          "weight": 6
+        },
+        {
+          "name": "Joshua Cooper Ramo",
+          "weight": 6
+        }
+      ]
+    }
+  }
+}

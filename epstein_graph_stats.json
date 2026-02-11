@@ -1,0 +1,226 @@
+{
+  "total_documents": 25800,
+  "total_nodes": 26088,
+  "total_edges": 77709,
+  "processing_time_seconds": 64.2,
+  "document_types": {
+    "other": 16358,
+    "email": 4276,
+    "legal_agreement": 1374,
+    "court_document": 1223,
+    "police_report": 1043,
+    "deposition": 554,
+    "report": 281,
+    "letter": 263,
+    "interview": 248,
+    "flight_record": 180
+  },
+  "entity_type_counts": {
+    "Person": 36849,
+    "Organization": 26082,
+    "Document": 25791,
+    "Location": 12820,
+    "LegalCase": 391
+  },
+  "relation_type_counts": {
+    "MENTIONS": 69828,
+    "ASSOCIATED_WITH": 35552,
+    "SENT_EMAIL": 3111,
+    "RECEIVED_EMAIL": 2616,
+    "REFERS_TO": 391,
+    "CC_EMAIL": 196
+  },
+  "dedup_persons_merged": 133,
+  "dedup_cases_merged": 2,
+  "node_type_breakdown": {
+    "Document": 25791,
+    "Person": 231,
+    "Organization": 29,
+    "Location": 26,
+    "LegalCase": 11
+  },
+  "top_connected_persons": [
+    {
+      "name": "Jeffrey Epstein",
+      "connections": 10328
+    },
+    {
+      "name": "Donald Trump",
+      "connections": 5152
+    },
+    {
+      "name": "Bill Clinton",
+      "connections": 2041
+    },
+    {
+      "name": "Woody Allen",
+      "connections": 1837
+    },
+    {
+      "name": "Leon Black",
+      "connections": 1764
+    },
+    {
+      "name": "Alan Dershowitz",
+      "connections": 1598
+    },
+    {
+      "name": "Steve Bannon",
+      "connections": 856
+    },
+    {
+      "name": "Brad Edwards",
+      "connections": 764
+    },
+    {
+      "name": "Michael Wolff",
+      "connections": 710
+    },
+    {
+      "name": "Ghislaine Maxwell",
+      "connections": 698
+    },
+    {
+      "name": "Virginia Roberts Giuffre",
+      "connections": 654
+    },
+    {
+      "name": "Ehud Barak",
+      "connections": 631
+    },
+    {
+      "name": "Kathy Ruemmler",
+      "connections": 594
+    },
+    {
+      "name": "Larry Summers",
+      "connections": 571
+    },
+    {
+      "name": "Prince Andrew",
+      "connections": 568
+    },
+    {
+      "name": "Bill Gates",
+      "connections": 567
+    },
+    {
+      "name": "Landon Thomas Jr.",
+      "connections": 543
+    },
+    {
+      "name": "Reid Weingarten",
+      "connections": 526
+    },
+    {
+      "name": "Richard Kahn",
+      "connections": 515
+    },
+    {
+      "name": "Darren Indyke",
+      "connections": 504
+    },
+    {
+      "name": "Jack Goldberg",
+      "connections": 392
+    },
+    {
+      "name": "Ken Starr",
+      "connections": 388
+    },
+    {
+      "name": "Martin G. Weinberg",
+      "connections": 375
+    },
+    {
+      "name": "Barry J. Cohen",
+      "connections": 357
+    },
+    {
+      "name": "Lawrence Krauss",
+      "connections": 339
+    },
+    {
+      "name": "Lesley Groff",
+      "connections": 312
+    },
+    {
+      "name": "Alexander Acosta",
+      "connections": 308
+    },
+    {
+      "name": "Les Wexner",
+      "connections": 264
+    },
+    {
+      "name": "David Schoen",
+      "connections": 233
+    },
+    {
+      "name": "Lisa New",
+      "connections": 230
+    }
+  ],
+  "top_mentioned_locations": [
+    {
+      "name": "New York",
+      "mentions": 3627
+    },
+    {
+      "name": "Palm Beach",
+      "mentions": 1559
+    },
+    {
+      "name": "Washington D.C.",
+      "mentions": 1427
+    },
+    {
+      "name": "Florida",
+      "mentions": 1259
+    },
+    {
+      "name": "London",
+      "mentions": 793
+    },
+    {
+      "name": "Paris",
+      "mentions": 738
+    },
+    {
+      "name": "Miami",
+      "mentions": 655
+    },
+    {
+      "name": "Hong Kong",
+      "mentions": 382
+    },
+    {
+      "name": "Moscow",
+      "mentions": 352
+    },
+    {
+      "name": "Manhattan",
+      "mentions": 309
+    },
+    {
+      "name": "Los Angeles",
+      "mentions": 278
+    },
+    {
+      "name": "U.S. Virgin Islands",
+      "mentions": 276
+    },
+    {
+      "name": "Tel Aviv",
+      "mentions": 189
+    },
+    {
+      "name": "New Mexico",
+      "mentions": 166
+    },
+    {
+      "name": "St. Thomas",
+      "mentions": 129
+    }
+  ]
+}
